@@ -1,0 +1,15 @@
+{
+  "name": "taskqueue-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "start:api": "npm run start -w packages/api",
+    "start:worker": "npm run start -w packages/worker",
+    "dev:api": "npm run dev -w packages/api",
+    "dev:worker": "npm run dev -w packages/worker"
+  }
+}
